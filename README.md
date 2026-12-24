@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/ewnry-purple/hero-dark.svg" width="100%" alt="HI EVERYONE!! im swaga1234123" />
+<img src="assets/ewnry-purple/hero-avatar.svg" width="100%" alt="HI EVERYONE!! im swaga1234123" />
 
 <img src="assets/ewnry-purple/about-dark.svg" width="100%" alt="About me" />
 
