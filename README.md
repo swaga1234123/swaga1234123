@@ -1,38 +1,30 @@
 <div align="center">
 
-<img src="assets/purple/hero.svg" width="100%" alt="swaga1234123" />
+<img src="assets/ewnry-purple/hero-dark.svg" width="100%" alt="HI EVERYONE!! im swaga1234123" />
 
-<br/>
+<img src="assets/ewnry-purple/about-dark.svg" width="100%" alt="About me" />
 
-<img src="assets/purple/about.svg" width="100%" alt="about" />
-
-<br/>
-
-<img src="assets/purple/stack.svg" width="100%" alt="stack" />
-
-<br/>
+<img src="assets/ewnry-purple/stack-dark.svg" width="100%" alt="Tech stack" />
 
 <a href="https://github.com/swaga1234123/claude-desktop-pet/releases/latest">
-  <img src="assets/purple/project-claude.svg" width="100%" alt="claude-desktop-pet" />
+  <img src="assets/ewnry-purple/project-angrplus-dark.svg" width="100%" alt="claude-desktop-pet" />
 </a>
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/swaga1234123/claude-desktop-pet/main/assets/demo.gif" width="600" alt="claude-desktop-pet demo" />
+<img src="https://raw.githubusercontent.com/swaga1234123/claude-desktop-pet/main/assets/demo.gif" width="640" alt="Claude Desktop Pet demo" />
 
 <br/><br/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=swaga1234123&show_icons=true&bg_color=12101A&title_color=A78BFA&text_color=F5F3FF&icon_color=A78BFA&border_color=2B243B&border_radius=12" height="158" alt="stats" />
-  <img src="https://streak-stats.demolab.com?user=swaga1234123&background=12101A&border=2B243B&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=F5F3FF&currStreakNum=F5F3FF&sideNums=F5F3FF&dates=8D84A3&border_radius=12" height="158" alt="streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=swaga1234123&show_icons=true&bg_color=1C1726&title_color=C4A5FF&text_color=EAE2F8&icon_color=C4A5FF&border_color=3E1F75&border_radius=16" height="162" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=swaga1234123&background=1C1726&border=3E1F75&ring=C4A5FF&fire=C4A5FF&currStreakLabel=C4A5FF&sideLabels=EAE2F8&currStreakNum=EAE2F8&sideNums=EAE2F8&dates=C4B8D9&border_radius=16" height="162" alt="GitHub Streak" />
 </p>
 
-<img src="assets/purple/wave.svg" width="100%" alt="" />
+<img src="assets/ewnry-purple/wave-dark.svg" width="100%" alt="" />
 
 <a href="https://github.com/swaga1234123?tab=repositories">
-  <img src="https://img.shields.io/badge/repos-12101A?style=for-the-badge&logo=github&logoColor=A78BFA" alt="repos" />
+  <img src="assets/ewnry-purple/button-2-dark.svg" width="auto" alt="My cool repos" />
 </a>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=swaga1234123&color=A78BFA&style=for-the-badge&label=views&labelColor=12101A" alt="views" />
 
 </div>
