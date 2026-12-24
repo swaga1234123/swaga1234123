@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="900" height="132">
+  <rect width="900" height="132" rx="18" fill="#131926"/>
+  <rect x="1" y="1" width="898" height="130" rx="17" fill="none" stroke="#2B3548" stroke-width="1.5"/>
+
+  <g font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+    <text x="34" y="42" fill="#F0F6FC" font-size="18" font-weight="700">ABOUT ME</text>
+    <line x1="34" y1="53" x2="128" y2="53" stroke="#D97757" stroke-width="3" stroke-linecap="round"/>
+
+    <text x="34" y="82" fill="#C9D1D9" font-size="15.5">
+      I like making fun, weird, and cute desktop programs for Windows.
+    </text>
+    <text x="34" y="106" fill="#8B9BB4" font-size="14.5">
+      Currently experimenting with pixel art, animations, C# / WPF, and Python.
+    </text>
+  </g>
+</svg>
