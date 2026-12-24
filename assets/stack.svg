@@ -1,32 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 128" width="900" height="128">
-  <rect width="900" height="128" rx="18" fill="#131926"/>
-  <rect x="1" y="1" width="898" height="126" rx="17" fill="none" stroke="#2B3548" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 116" width="840" height="116">
+  <rect width="840" height="116" rx="16" fill="#121212"/>
+  <rect x="0.75" y="0.75" width="838.5" height="114.5" rx="15.25" fill="none" stroke="#262626" stroke-width="1.5"/>
 
-  <g font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
-    <text x="34" y="40" fill="#F0F6FC" font-size="18" font-weight="700">TECH STACK</text>
-    <line x1="34" y1="51" x2="136" y2="51" stroke="#58A6FF" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="36" y="40" fill="#7CE38B" font-size="12" font-weight="700" letter-spacing="1.8">02 / STACK</text>
 
     <g font-size="14" font-weight="700" text-anchor="middle">
-      <rect x="34" y="68" width="96" height="38" rx="10" fill="#2A1D3D" stroke="#8957E5" stroke-opacity="0.7"/>
-      <text x="82" y="92" fill="#D2A8FF">C#</text>
+      <rect x="36" y="58" width="90" height="36" rx="8" fill="#1A1A1A" stroke="#2E2E2E"/>
+      <text x="81" y="81" fill="#F2F2F2">c#</text>
 
-      <rect x="142" y="68" width="114" height="38" rx="10" fill="#221D3D" stroke="#7966F3" stroke-opacity="0.7"/>
-      <text x="199" y="92" fill="#C4B9FF">.NET 10</text>
+      <rect x="138" y="58" width="112" height="36" rx="8" fill="#1A1A1A" stroke="#2E2E2E"/>
+      <text x="194" y="81" fill="#F2F2F2">.net 10</text>
 
-      <rect x="268" y="68" width="96" height="38" rx="10" fill="#16283E" stroke="#58A6FF" stroke-opacity="0.7"/>
-      <text x="316" y="92" fill="#9BCBFF">WPF</text>
+      <rect x="262" y="58" width="90" height="36" rx="8" fill="#1A1A1A" stroke="#2E2E2E"/>
+      <text x="307" y="81" fill="#F2F2F2">wpf</text>
 
-      <rect x="376" y="68" width="114" height="38" rx="10" fill="#2A2616" stroke="#E3B341" stroke-opacity="0.7"/>
-      <text x="433" y="92" fill="#FFE082">Python</text>
+      <rect x="364" y="58" width="112" height="36" rx="8" fill="#1A1A1A" stroke="#2E2E2E"/>
+      <text x="420" y="81" fill="#F2F2F2">python</text>
 
-      <rect x="502" y="68" width="114" height="38" rx="10" fill="#16293B" stroke="#007ACC" stroke-opacity="0.8"/>
-      <text x="559" y="92" fill="#79C0FF">VS Code</text>
+      <rect x="488" y="58" width="112" height="36" rx="8" fill="#1A1A1A" stroke="#2E2E2E"/>
+      <text x="544" y="81" fill="#F2F2F2">vscode</text>
 
-      <rect x="628" y="68" width="96" height="38" rx="10" fill="#2E1C1A" stroke="#F05033" stroke-opacity="0.7"/>
-      <text x="676" y="92" fill="#FFA198">Git</text>
+      <rect x="612" y="58" width="84" height="36" rx="8" fill="#1A1A1A" stroke="#2E2E2E"/>
+      <text x="654" y="81" fill="#F2F2F2">git</text>
 
-      <rect x="736" y="68" width="128" height="38" rx="10" fill="#1D2430" stroke="#6E7681" stroke-opacity="0.8"/>
-      <text x="800" y="92" fill="#F0F6FC">GitHub</text>
+      <rect x="708" y="58" width="96" height="36" rx="8" fill="#1A1A1A" stroke="#2E2E2E"/>
+      <text x="756" y="81" fill="#7CE38B">github</text>
     </g>
   </g>
 </svg>
