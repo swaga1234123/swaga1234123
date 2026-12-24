@@ -1,60 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 154" width="900" height="154">
-  <defs>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#151C2B"/>
-      <stop offset="100%" stop-color="#221922"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 144" width="840" height="144">
+  <rect width="840" height="144" rx="16" fill="#121212"/>
+  <rect x="0.75" y="0.75" width="838.5" height="142.5" rx="15.25" fill="none" stroke="#262626" stroke-width="1.5"/>
 
-  <rect width="900" height="154" rx="18" fill="url(#cardBg)"/>
-  <rect x="1" y="1" width="898" height="152" rx="17" fill="none" stroke="#D97757" stroke-opacity="0.55" stroke-width="1.5"/>
-
-  <!-- Small Claude pixel badge -->
-  <g transform="translate(34, 34) scale(0.92)">
-    <rect x="0" y="0" width="82" height="82" rx="16" fill="#0F1420" stroke="#30394D" stroke-width="1.5"/>
-    <g transform="translate(10, 12) scale(0.60)">
-      <rect x="26" y="74" width="8" height="16" fill="#D97757"/>
-      <rect x="39" y="74" width="8" height="12" fill="#D97757"/>
-      <rect x="57" y="74" width="8" height="16" fill="#D97757"/>
-      <rect x="70" y="74" width="8" height="12" fill="#D97757"/>
-      <rect x="8" y="48" width="10" height="10" fill="#D97757"/>
-      <rect x="86" y="48" width="10" height="10" fill="#D97757"/>
-      <rect x="18" y="36" width="68" height="39" fill="#D97757"/>
-      <rect x="31" y="48" width="9" height="9" fill="#0F0F0F"/>
-      <rect x="64" y="48" width="9" height="9" fill="#0F0F0F"/>
-      <g transform="translate(30, 0)">
-        <rect x="10" y="24" width="36" height="9" fill="#D92929"/>
-        <rect x="14" y="18" width="30" height="7" fill="#D92929"/>
-        <rect x="20" y="12" width="22" height="7" fill="#D92929"/>
-        <rect x="26" y="7" width="16" height="6" fill="#D92929"/>
-        <rect x="4" y="31" width="46" height="9" fill="#FFFFFF"/>
-        <rect x="46" y="11" width="11" height="11" fill="#FFFFFF"/>
-      </g>
-    </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="36" y="38" fill="#7CE38B" font-size="12" font-weight="700" letter-spacing="1.8">03 / PROJECT</text>
   </g>
 
   <g font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
-    <text x="132" y="54" fill="#F0F6FC" font-size="24" font-weight="800">claude-desktop-pet</text>
-    <text x="132" y="82" fill="#B6C2D4" font-size="14.5">
-      Tiny pixel Claude Code in a winter hat that roams your screen, drops his hat, grabs your cursor,
+    <text x="36" y="76" fill="#F2F2F2" font-size="28" font-weight="800" letter-spacing="-0.6">claude-desktop-pet</text>
+    <text x="36" y="106" fill="#8C8C8C" font-size="14.5">
+      tiny pixel claude that drops his hat, grabs your cursor &amp; pulls out notepad.
     </text>
-    <text x="132" y="102" fill="#B6C2D4" font-size="14.5">
-      and pulls out Windows Notepad to roast you (auto EN / RU).
-    </text>
-
-    <g font-size="12" font-weight="700" text-anchor="middle">
-      <rect x="132" y="114" width="54" height="22" rx="6" fill="#2A1E24" stroke="#D97757" stroke-opacity="0.5"/>
-      <text x="159" y="129" fill="#FFB296">C#</text>
-
-      <rect x="194" y="114" width="76" height="22" rx="6" fill="#18273B" stroke="#58A6FF" stroke-opacity="0.5"/>
-      <text x="232" y="129" fill="#9BCBFF">WPF</text>
-
-      <rect x="278" y="114" width="118" height="22" rx="6" fill="#1E2B22" stroke="#3FB950" stroke-opacity="0.5"/>
-      <text x="337" y="129" fill="#8FE3A0">Single EXE ~72 MB</text>
-    </g>
-
-    <!-- Download button -->
-    <rect x="708" y="56" width="160" height="42" rx="12" fill="#D97757"/>
-    <text x="788" y="82" fill="#FFFFFF" font-size="14.5" font-weight="800" text-anchor="middle">Download v1.0.1 →</text>
   </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <rect x="652" y="52" width="152" height="42" rx="10" fill="#7CE38B"/>
+    <text x="728" y="78" fill="#0F0F0F" font-size="14" font-weight="800" text-anchor="middle">get v1.0.1 ↗</text>
+  </g>
+
+  <rect x="36" y="122" width="6" height="6" fill="#D97757"/>
+  <text x="48" y="129" fill="#6E6E6E" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">c# · wpf · win-x64 · single exe</text>
 </svg>
