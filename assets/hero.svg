@@ -1,21 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240">
-  <rect width="840" height="240" rx="16" fill="#121212"/>
-  <rect x="0.75" y="0.75" width="838.5" height="238.5" rx="15.25" fill="none" stroke="#262626" stroke-width="1.5"/>
+  <rect width="840" height="240" rx="16" fill="#12101A"/>
+  <rect x="0.75" y="0.75" width="838.5" height="238.5" rx="15.25" fill="none" stroke="#2B243B" stroke-width="1.5"/>
 
-  <!-- Subtle dot grid (classic minimal editorial texture) -->
   <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="1" fill="#232323"/>
+    <circle cx="2" cy="2" r="1" fill="#262036"/>
   </pattern>
-  <rect x="2" y="2" width="836" height="236" rx="14" fill="url(#dots)" opacity="0.65"/>
+  <rect x="2" y="2" width="836" height="236" rx="14" fill="url(#dots)" opacity="0.75"/>
 
-  <!-- Left minimal typography -->
   <g font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace">
-    <text x="48" y="64" fill="#7CE38B" font-size="13" font-weight="700" letter-spacing="1.5">~/swaga1234123</text>
+    <text x="48" y="64" fill="#A78BFA" font-size="13" font-weight="700" letter-spacing="1.5">~/swaga1234123</text>
   </g>
   <g font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
-    <text x="46" y="128" fill="#F2F2F2" font-size="58" font-weight="800" letter-spacing="-2">swaga1234123</text>
-    <text x="48" y="168" fill="#8E8E8E" font-size="18" font-weight="500">desktop pets, pixel stuff &amp; random experiments.</text>
-    <line x1="48" y1="194" x2="108" y2="194" stroke="#7CE38B" stroke-width="3" stroke-linecap="square"/>
+    <text x="46" y="128" fill="#F5F3FF" font-size="58" font-weight="800" letter-spacing="-2">swaga1234123</text>
+    <text x="48" y="168" fill="#9A92B0" font-size="18" font-weight="500">desktop pets, pixel stuff &amp; random experiments.</text>
+    <line x1="48" y1="194" x2="108" y2="194" stroke="#A78BFA" stroke-width="3" stroke-linecap="square"/>
   </g>
 
   <!-- Crisp flat pixel Claude Code mascot -->
